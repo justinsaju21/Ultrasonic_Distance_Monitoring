@@ -1,0 +1,13 @@
+# Arduino
+.arduino15/
+.build/
+build/
+*.elf
+*.hex
+*.bin
+*.lock
+*.log
+
+# VS Code
+.vscode/
+*.code-workspace
